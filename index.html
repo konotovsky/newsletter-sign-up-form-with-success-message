@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <title>
+      Frontend Mentor | Newsletter sign-up form with success message
+    </title>
+  </head>
+  <body>
+    <main>
+      <form class="form" novalidate>
+        <picture class="form__image">
+          <source
+            media="(min-width: 1440px)"
+            srcset="./assets/images/illustration-sign-up-desktop.svg"
+          />
+          <source
+            media="(min-width: 768px)"
+            srcset="./assets/images/illustration-sign-up-tablet.svg"
+          />
+          <img
+            src="./assets/images/illustration-sign-up-mobile.svg"
+            alt="Illustration"
+          />
+        </picture>
+        <div class="container">
+          <div class="form__content">
+            <h1 class="form__title text-preset-1">Stay updated!</h1>
+            <p class="form__text text-preset-2">
+              Join 60,000+ product managers receiving monthly updates on:
+            </p>
+
+            <ul class="form__list">
+              <li class="form__list-item text-preset-2">
+                Product discovery and building what matters
+              </li>
+              <li class="form__list-item text-preset-2">
+                Measuring to ensure updates are a success
+              </li>
+              <li class="form__list-item text-preset-2">And much more!</li>
+            </ul>
+
+            <div class="form__group">
+              <div class="form__group-labels">
+                <label class="form__label text-preset-3" for="email"
+                  >Email address</label
+                >
+                <div class="form__error text-preset-3">
+                  Valid email required
+                </div>
+              </div>
+              <input
+                class="form__input text-preset-2"
+                type="email"
+                id="email"
+                name="email"
+                placeholder="email@company.com"
+              />
+              <button class="form__submit text-preset-2" type="submit">
+                Subscribe to monthly newsletter
+              </button>
+            </div>
+          </div>
+        </div>
+      </form>
+      <div class="success">
+        <div class="container">
+          <div class="success__content">
+            <img
+              class="success__img"
+              src="./assets/images/icon-success.svg"
+              alt="Success icon"
+            />
+            <h1 class="success__title text-preset-1">
+              Thanks for subscribing!
+            </h1>
+            <p class="success__text text-preset-2">
+              A confirmation email has been sent to <b>ash@loremcompany.com</b>.
+              Please open it and click the button inside to confirm your
+              subscription
+            </p>
+          </div>
+          <button id="dismiss" class="form__submit text-preset-2">
+            Dismiss message
+          </button>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
